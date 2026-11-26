@@ -1,6 +1,6 @@
 // Beger MDT Hub - service worker
 // เปลี่ยนเลขเวอร์ชันทุกครั้งที่แก้ไฟล์ เพื่อให้เครื่องที่ติดตั้งไว้โหลดของใหม่
-const CACHE = 'mdt-hub-v2';
+const CACHE = 'mdt-hub-v4';
 const SHELL = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png',
