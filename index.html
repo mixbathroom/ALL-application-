@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#0e1a33">
 <meta name="description" content="รวมเว็บแอปงาน Modern Trade ของ Beger ไว้ในที่เดียว">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="MDT Hub">
@@ -187,7 +187,7 @@ footer b{color:#fff;font-family:var(--display);font-weight:600}
 <nav class="nav" aria-label="เมนูหลัก">
   <div class="container">
     <a class="brand" href="#top" aria-label="Beger MDT Hub หน้าแรก">
-      <img src="icons/icon-192.png" width="30" height="30" alt="" style="border-radius:7px">
+      <img src="icon-192.png" width="30" height="30" alt="" style="border-radius:7px">
       <b>Beger MDT Hub</b><span>Modern Trade</span>
     </a>
     <div class="nav-links">
@@ -479,7 +479,7 @@ $chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)retu
 $q.addEventListener('input',render);
 document.getElementById('heroForm').addEventListener('submit',e=>{e.preventDefault();render();document.getElementById('apps').scrollIntoView({behavior:'smooth'});});
 
-const SHOT={pdf:"shots/pdf.jpg",daily:"shots/daily.jpg",intel:"shots/intel.jpg",coin:"shots/coin.jpg",upload:"shots/upload.jpg",nonmove:"shots/nonmove.jpg",shelf:"shots/shelf.jpg",project:"shots/project.jpg",users:"shots/users.jpg"};
+const SHOT={pdf:"pdf.jpg",daily:"daily.jpg",intel:"intel.jpg",coin:"coin.jpg",upload:"upload.jpg",nonmove:"nonmove.jpg",shelf:"shelf.jpg",project:"project.jpg",users:"users.jpg"};
 const BLURRED={};
 function reel(){
   const el=document.getElementById('reel');

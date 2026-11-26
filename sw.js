@@ -1,11 +1,11 @@
 // Beger MDT Hub - service worker
 // เปลี่ยนเลขเวอร์ชันทุกครั้งที่แก้ไฟล์ เพื่อให้เครื่องที่ติดตั้งไว้โหลดของใหม่
-const CACHE = 'mdt-hub-v1';
+const CACHE = 'mdt-hub-v2';
 const SHELL = [
   './', './index.html', './manifest.webmanifest',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png',
-  './shots/daily.jpg', './shots/intel.jpg', './shots/coin.jpg', './shots/upload.jpg', './shots/nonmove.jpg',
-  './shots/shelf.jpg', './shots/project.jpg', './shots/users.jpg', './shots/pdf.jpg'
+  './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png',
+  './daily.jpg', './intel.jpg', './coin.jpg', './upload.jpg', './nonmove.jpg',
+  './shelf.jpg', './project.jpg', './users.jpg', './pdf.jpg'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
